@@ -1,0 +1,6 @@
+rank,asin,title,price,rating,review_count,image_url,category,date,site
+1,DEMO000001,Canvas Weekender,20.99,4.1,112,,Travel Bags,2026-09-15,US
+2,DEMO000002,City Backpack,21.99,4.2,122,,Travel Bags,2026-09-15,US
+3,DEMO000003,Forest Tote,22.99,4.3,132,,Travel Bags,2026-09-15,US
+4,DEMO000004,Mini Carryall,23.99,4.4,142,,Travel Bags,2026-09-15,US
+5,DEMO000005,Ocean Duffel,24.99,4.5,152,,Travel Bags,2026-09-15,US

@@ -1,5 +1,8 @@
 # 亚马逊 BSR 排名追踪
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-bsr-tracker)**  
+作者 Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 亚马逊 BSR 排名追踪 — 确认站点、类目与阈值，验证当日快照；按 ASIN 与前日比对，区分升降、新入和掉榜，掉榜另查详情页；输出 CSV、简报和 HTML 看板，单日不推断趋势

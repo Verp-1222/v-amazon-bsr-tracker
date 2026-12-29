@@ -1,5 +1,8 @@
 # Amazon Best Sellers Rank tracker
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-bsr-tracker)**  
+Created by Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 Amazon Best Sellers Rank tracker — Validate market, category, threshold and daily snapshot; join by ASIN to classify gains, losses, entrants and exits and verify missing pages separately; deliver CSV, digest and HTML dashboard without inferring trends from one day
